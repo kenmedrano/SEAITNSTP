@@ -1,0 +1,5 @@
+# Serve Android APK files with the proper package installer MIME type
+AddType application/vnd.android.package-archive .apk
+<FilesMatch "\.(php|phtml|php5|php7|php8|phar)$">
+    Deny from all
+</FilesMatch>
